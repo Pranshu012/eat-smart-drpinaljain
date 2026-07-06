@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Eat Smart">
+  <title>Eat Smart</title>
+  <!-- leaves (sprout of natural, home-cooked food + growth) -->
+  <path d="M32 25 Q19 22 19 9 Q30 13 32 25 Z" fill="#6f9d7f"/>
+  <path d="M32 23 Q45 20 45 8 Q34 12 32 23 Z" fill="#cc5f34"/>
+  <!-- stem -->
+  <path d="M32 34 L32 20" stroke="#2f6b46" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- bowl body (nourishment) -->
+  <path d="M12 33 C13 47 51 47 52 33 Z" fill="#2f6b46"/>
+  <!-- bowl rim -->
+  <ellipse cx="32" cy="33" rx="21" ry="4" fill="#1e3a2b"/>
+</svg>

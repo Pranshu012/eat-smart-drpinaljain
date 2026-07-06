@@ -1,0 +1,14 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "eatsmart",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-c",
+        "import sys; sys.path = [p for p in sys.path if p not in ('', '.', None)]; import http.server, socketserver, functools; socketserver.TCPServer.allow_reuse_address = True; D = '/private/tmp/claude-501/-Users-pranshu-Documents-PinalDi-Website/31be7bf2-97ac-41e1-9121-97a9d468113b/scratchpad/site'; H = functools.partial(http.server.SimpleHTTPRequestHandler, directory=D); socketserver.TCPServer(('', 4173), H).serve_forever()"
+      ],
+      "port": 4173
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:drpinaljain.lovable.app)",
+      "mcp__adac6f5f-88c0-4338-a766-beb2bfc98c42__getInstagramUser",
+      "WebFetch(domain:www.instagram.com)",
+      "Bash(cp -R '/Users/pranshu/Documents/PinalDi Website/index.html' '/Users/pranshu/Documents/PinalDi Website/about.html' '/Users/pranshu/Documents/PinalDi Website/services.html' '/Users/pranshu/Documents/PinalDi Website/learn.html' '/Users/pranshu/Documents/PinalDi Website/bmi.html' '/Users/pranshu/Documents/PinalDi Website/testimonials.html' '/Users/pranshu/Documents/PinalDi Website/book.html' '/Users/pranshu/Documents/PinalDi Website/robots.txt' '/Users/pranshu/Documents/PinalDi Website/sitemap.xml' /private/tmp/claude-501/-Users-pranshu-Documents-PinalDi-Website/31be7bf2-97ac-41e1-9121-97a9d468113b/scratchpad/site/)",
+      "Bash(cp -R '/Users/pranshu/Documents/PinalDi Website/assets' /private/tmp/claude-501/-Users-pranshu-Documents-PinalDi-Website/31be7bf2-97ac-41e1-9121-97a9d468113b/scratchpad/site/assets)",
+      "Bash(npm -v)",
+      "Bash(gh auth *)",
+      "Bash(gh api *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git -c user.email=\"pranshu@eatsmart.local\" -c user.name=\"Pranshu\" commit -q -m \"Eat Smart — Dr. Pinal Jain website\")",
+      "Bash(git branch *)"
+    ]
+  }
+}
